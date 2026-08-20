@@ -14,14 +14,14 @@ Currently, I work as an intern in the IP area, but my main interest lies in low-
 🔭 Currently working with: IP / networking concepts <br>
 🌱 Learning more about: Data Structures & Algorithms <br>
 💻 Main focus: C and C++ <br>
-⚡ Interests: Embedded systems, electronics, and efficient code
+⚡ Interests: Embedded systems, electronics, telecommunications
 
 ---
 
 ## 🛠️ Technologies
 
 **Languages:** C, C++, C#, Python <br>
-**Tools:** Git, VS Code, CMake <br>
+**Tools:** Git, VSCode, CMake <br>
 **Concepts:** Data Structures, Algorithms, Circuit Analysis
 
 ---
